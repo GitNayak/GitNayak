@@ -9,7 +9,7 @@ from ML models to full-stack web apps.
 
 - 🎓 MCA student (Final Year)
 - 🌱 Currently exploring: Deep Learning & Full Stack Development
-- 🎯 Seeking roles in: Python Development | Data Science & ML | Full Stack
+- 🎯 Seeking roles in: Python Development | Data Science & AI/ML | Full Stack
 - 📍 Based in India
 - 💬 Ask me about: Machine Learning, Computer Vision, SQL, Python
 
